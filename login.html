@@ -4,17 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login - MedCare Nigeria</title>
-    <!-- Font Awesome -->
+    <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Login Page CSS -->
     <link rel="stylesheet" href="login.css">
 </head>
 <body>
-    <!-- Loading screen - HIDDEN BY DEFAULT -->
-    <div id="loginLoading" style="display: none;">
-        <div style="position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);">
-            Loading...
+    <!-- Login Loading Spinner -->
+    <div id="loginLoading" class="login-loading">
+        <div class="login-spinner">
+            <i class="fas fa-sync-alt"></i>
         </div>
+        <p class="login-loading-text">Loading login...</p>
     </div>
 
     <!-- Back to Home Button -->
@@ -138,18 +139,8 @@
         </div>
     </div>
 
-    <!-- Load Supabase FIRST -->
+    <!-- Login JavaScript -->
     <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
-
-    <!-- Load our login.js -->
     <script src="login.js"></script>
-
-    <!-- Simple safety script -->
-    <script>
-        // Hide loading after page loads
-        window.addEventListener('load', function() {
-            document.getElementById('loginLoading').style.display = 'none';
-        });
-    </script>
 </body>
 </html>
