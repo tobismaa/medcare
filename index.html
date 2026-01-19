@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCare Nigeria - Modern Healthcare Management</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Our Custom CSS -->
+    <link rel="stylesheet" href="index_styles.css">
+</head>
+<body>
+    <!-- Loading Spinner -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="spinner">
+            <i class="fas fa-sync-alt"></i>
+        </div>
+        <p class="loading-text">Please wait...</p>
+    </div>
+
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <!-- Logo -->
+                    <div class="logo">
+                        <div class="logo-icon">🏥</div>
+                        <span class="logo-text">MEDCARE NIGERIA</span>
+                    </div>
+
+                    <!-- Navigation -->
+                    <nav class="nav">
+                        <a href="#home" class="nav-link">HOME</a>
+                        <a href="#features" class="nav-link">FEATURES</a>
+                        <a href="#contact" class="nav-link">CONTACT</a>
+                        <a href="login.html" class="login-btn-small">
+                            LOGIN
+                        </a>
+                    </nav>
+
+                    <!-- Mobile menu button -->
+                    <button id="mobileMenuBtn" class="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile menu -->
+                <div id="mobileMenu" class="mobile-menu">
+                    <a href="#home" class="mobile-nav-link">HOME</a>
+                    <a href="#features" class="mobile-nav-link">FEATURES</a>
+                    <a href="#contact" class="mobile-nav-link">CONTACT</a>
+                    <a href="login.html" class="mobile-login-btn">
+                        LOGIN
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <h1 class="hero-title">
+                    Modern Healthcare Management<br>
+                    for <span class="hero-highlight">Nigerian Hospitals</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Streamline your hospital operations with our all-in-one<br>
+                    management system designed specifically for Nigeria's healthcare needs
+                </p>
+                <div class="hero-buttons">
+                    <a href="login.html" class="btn-primary">
+                        <i class="fas fa-rocket"></i> GET STARTED
+                    </a>
+                    <button onclick="handleButtonClick('watchDemo')" class="btn-secondary">
+                        <i class="fas fa-play-circle"></i> WATCH DEMO
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <!-- Hospital Stat -->
+                    <div class="stat-card">
+                        <div class="stat-icon">🏥</div>
+                        <div class="stat-value">500+</div>
+                        <p class="stat-label">Hospitals</p>
+                    </div>
+
+                    <!-- Patients Stat -->
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-value">50K+</div>
+                        <p class="stat-label">Patients</p>
+                    </div>
+
+                    <!-- Doctors Stat -->
+                    <div class="stat-card">
+                        <div class="stat-icon">👨‍⚕️</div>
+                        <div class="stat-value">10K+</div>
+                        <p class="stat-label">Doctors</p>
+                    </div>
+
+                    <!-- Satisfaction Stat -->
+                    <div class="stat-card">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-value">99%</div>
+                        <p class="stat-label">Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Built for Nigerian Healthcare</h2>
+                    <p class="section-subtitle">
+                        Everything you need to manage your hospital efficiently
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <!-- Feature 1 -->
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #1E40AF;">📱</div>
+                        <h3 class="feature-title">OFFLINE FIRST</h3>
+                        <p class="feature-desc">Works without internet</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #059669;">💊</div>
+                        <h3 class="feature-title">PHARMACY MGMT</h3>
+                        <p class="feature-desc">Manage drugs & track expiry</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #7C3AED;">📊</div>
+                        <h3 class="feature-title">REAL-TIME ANALYTICS</h3>
+                        <p class="feature-desc">Live reports & hospital KPIs</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #2563EB;">🏥</div>
+                        <h3 class="feature-title">PATIENT MANAGEMENT</h3>
+                        <p class="feature-desc">Complete EMR with history</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Feature 5 -->
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #F59E0B;">💳</div>
+                        <h3 class="feature-title">NHIS INTEGRATED</h3>
+                        <p class="feature-desc">Process claims in minutes</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Feature 6 -->
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #DC2626;">🔒</div>
+                        <h3 class="feature-title">SECURE & NDPR</h3>
+                        <p class="feature-desc">NDPR compliant protection</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Why Choose MedCare?</h2>
+                </div>
+
+                <div class="benefits-grid">
+                    <!-- Benefit 1 -->
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle benefit-icon"></i>
+                        <p class="benefit-text">Reduce patient wait time by 40%</p>
+                    </div>
+
+                    <!-- Benefit 2 -->
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle benefit-icon"></i>
+                        <p class="benefit-text">Cut billing errors by 90%</p>
+                    </div>
+
+                    <!-- Benefit 3 -->
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle benefit-icon"></i>
+                        <p class="benefit-text">NHIS claims processed in minutes</p>
+                    </div>
+
+                    <!-- Benefit 4 -->
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle benefit-icon"></i>
+                        <p class="benefit-text">Works on any device</p>
+                    </div>
+
+                    <!-- Benefit 5 -->
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle benefit-icon"></i>
+                        <p class="benefit-text">24/7 Nigerian support</p>
+                    </div>
+
+                    <!-- Benefit 6 -->
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle benefit-icon"></i>
+                        <p class="benefit-text">NDPR compliant security</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to Transform Your Hospital?</h2>
+                    <p class="cta-subtitle">
+                        Start your 30-day free trial. No credit card required.
+                    </p>
+                    <a href="login.html" class="cta-btn">
+                        <i class="fas fa-rocket"></i> START FREE TRIAL
+                    </a>
+                    <p class="cta-footer">Small Clinic? Large Hospital? We have plans for everyone.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="contact" class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <!-- Footer Logo & Description -->
+                    <div class="footer-logo-section">
+                        <div class="footer-logo-icon">🏥</div>
+                        <h3 class="footer-title">MEDCARE NIGERIA</h3>
+                        <p class="footer-desc">
+                            Modern healthcare management system for Nigerian hospitals.
+                        </p>
+                    </div>
+
+                    <!-- Technology Tags -->
+                    <div class="tech-tags">
+                        <span class="tech-tag tag-blue">PostgreSQL</span>
+                        <span class="tech-tag tag-green">React.js</span>
+                        <span class="tech-tag tag-purple">Node.js</span>
+                    </div>
+
+                    <!-- Divider -->
+                    <div class="footer-divider"></div>
+
+                    <!-- Copyright -->
+                    <div class="copyright">
+                        <p>© 2024 MedCare Nigeria. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="index.js"></script>
+</body>
+</html>

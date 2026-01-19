@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Admin Dashboard - MedCare Nigeria</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Super Admin CSS -->
+    <link rel="stylesheet" href="superadmin.css">
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="spinner">
+            <i class="fas fa-sync-alt"></i>
+        </div>
+        <p class="loading-text">Loading Dashboard...</p>
+    </div>
+
+    <!-- Back to Home Button -->
+    <a href="index.html" class="back-to-home">
+        <i class="fas fa-arrow-left"></i> Back to Home
+    </a>
+
+    <!-- Super Admin Dashboard -->
+    <div class="superadmin-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="admin-avatar">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+                <h2 class="admin-title">Super Admin</h2>
+                <p class="admin-email">superadmin@medcare.ng</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#dashboard" class="nav-item active" data-section="dashboard">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#hospitals" class="nav-item" data-section="hospitals">
+                    <i class="fas fa-hospital"></i>
+                    <span>Hospitals</span>
+                    <span class="badge">500+</span>
+                </a>
+                <a href="#users" class="nav-item" data-section="users">
+                    <i class="fas fa-users"></i>
+                    <span>Users</span>
+                    <span class="badge">10K+</span>
+                </a>
+                <a href="#master-data" class="nav-item" data-section="master-data">
+                    <i class="fas fa-database"></i>
+                    <span>Master Data</span>
+                </a>
+                <a href="#billing" class="nav-item" data-section="billing">
+                    <i class="fas fa-credit-card"></i>
+                    <span>Billing Config</span>
+                </a>
+                <a href="#audit" class="nav-item" data-section="audit">
+                    <i class="fas fa-history"></i>
+                    <span>Audit Logs</span>
+                </a>
+                <a href="#integrations" class="nav-item" data-section="integrations">
+                    <i class="fas fa-plug"></i>
+                    <span>Integrations</span>
+                </a>
+                <a href="#backup" class="nav-item" data-section="backup">
+                    <i class="fas fa-hdd"></i>
+                    <span>Backup & Restore</span>
+                </a>
+                <a href="#settings" class="nav-item" data-section="settings">
+                    <i class="fas fa-cog"></i>
+                    <span>System Settings</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+                <p class="system-status">
+                    <i class="fas fa-circle" style="color: #10b981;"></i>
+                    System Online
+                </p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="content-header">
+                <div class="header-left">
+                    <h1>Super Admin Dashboard</h1>
+                    <p class="welcome-text">Welcome back, Super Administrator</p>
+                </div>
+                <div class="header-right">
+                    <div class="date-time">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span id="currentDateTime">Loading...</span>
+                    </div>
+                    <div class="quick-actions">
+                        <button class="action-btn" title="Refresh">
+                            <i class="fas fa-sync-alt"></i>
+                        </button>
+                        <button class="action-btn" title="Notifications">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-count">3</span>
+                        </button>
+                        <button class="action-btn" title="Help">
+                            <i class="fas fa-question-circle"></i>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content Sections -->
+            <div class="content-sections">
+                <!-- Dashboard Section -->
+                <section id="dashboard" class="content-section active">
+                    <div class="section-header">
+                        <h2>System Overview</h2>
+                        <div class="date-range">
+                            <i class="fas fa-calendar"></i>
+                            Last 30 Days
+                        </div>
+                    </div>
+
+                    <!-- Stats Cards -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background: #3b82f6;">
+                                <i class="fas fa-hospital"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>Active Hospitals</h3>
+                                <div class="stat-value">527</div>
+                                <div class="stat-change positive">
+                                    <i class="fas fa-arrow-up"></i> 12 new this month
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background: #10b981;">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>Total Users</h3>
+                                <div class="stat-value">10,483</div>
+                                <div class="stat-change positive">
+                                    <i class="fas fa-arrow-up"></i> 247 new users
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background: #8b5cf6;">
+                                <i class="fas fa-file-invoice-dollar"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>Revenue</h3>
+                                <div class="stat-value">₦248.7M</div>
+                                <div class="stat-change positive">
+                                    <i class="fas fa-arrow-up"></i> 18% increase
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background: #f59e0b;">
+                                <i class="fas fa-stethoscope"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>Active Doctors</h3>
+                                <div class="stat-value">3,842</div>
+                                <div class="stat-change positive">
+                                    <i class="fas fa-arrow-up"></i> 89 new doctors
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- System Health -->
+                    <div class="system-health">
+                        <h3>System Health Status</h3>
+                        <div class="health-grid">
+                            <div class="health-item good">
+                                <i class="fas fa-server"></i>
+                                <span>Database</span>
+                                <div class="health-status">100%</div>
+                            </div>
+                            <div class="health-item good">
+                                <i class="fas fa-network-wired"></i>
+                                <span>API Service</span>
+                                <div class="health-status">99.8%</div>
+                            </div>
+                            <div class="health-item warning">
+                                <i class="fas fa-cloud"></i>
+                                <span>Backup Service</span>
+                                <div class="health-status">95%</div>
+                            </div>
+                            <div class="health-item good">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Security</span>
+                                <div class="health-status">100%</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recent Activities -->
+                    <div class="recent-activities">
+                        <h3>Recent System Activities</h3>
+                        <div class="activities-list">
+                            <div class="activity-item">
+                                <i class="fas fa-hospital activity-icon" style="color: #3b82f6;"></i>
+                                <div class="activity-content">
+                                    <p>New hospital registered: <strong>Lagos General Hospital</strong></p>
+                                    <small>Just now • By System Admin</small>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <i class="fas fa-user-plus activity-icon" style="color: #10b981;"></i>
+                                <div class="activity-content">
+                                    <p>New user created: <strong>Dr. Adebayo Oluwaseun</strong></p>
+                                    <small>5 minutes ago • By Hospital Admin</small>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <i class="fas fa-database activity-icon" style="color: #8b5cf6;"></i>
+                                <div class="activity-content">
+                                    <p>Master data updated: <strong>Drug Formulary</strong></p>
+                                    <small>15 minutes ago • By Super Admin</small>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <i class="fas fa-backup activity-icon" style="color: #f59e0b;"></i>
+                                <div class="activity-content">
+                                    <p>System backup completed successfully</p>
+                                    <small>1 hour ago • Automated System</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Hospitals Section -->
+                <section id="hospitals" class="content-section">
+                    <div class="section-header">
+                        <h2>Hospital Management</h2>
+                        <button class="btn-primary">
+                            <i class="fas fa-plus"></i> Add New Hospital
+                        </button>
+                    </div>
+
+                    <div class="section-content">
+                        <p>Hospital management content will appear here.</p>
+                    </div>
+                </section>
+
+                <!-- Users Section -->
+                <section id="users" class="content-section">
+                    <div class="section-header">
+                        <h2>User Management</h2>
+                        <button class="btn-primary">
+                            <i class="fas fa-user-plus"></i> Create New User
+                        </button>
+                    </div>
+
+                    <div class="section-content">
+                        <p>User management content will appear here.</p>
+                    </div>
+                </section>
+
+                <!-- Master Data Section -->
+                <section id="master-data" class="content-section">
+                    <div class="section-header">
+                        <h2>Master Data Control</h2>
+                        <button class="btn-primary">
+                            <i class="fas fa-upload"></i> Import Data
+                        </button>
+                    </div>
+
+                    <div class="section-content">
+                        <p>Master data management content will appear here.</p>
+                    </div>
+                </section>
+
+                <!-- Other sections will be similarly structured -->
+            </div>
+        </main>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="superadmin.js"></script>
+</body>
+</html>

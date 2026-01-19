@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Admin Dashboard - MedCare Nigeria</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="hospitaladmin.css">
+</head>
+<body>
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="spinner">
+            <i class="fas fa-sync-alt"></i>
+        </div>
+        <p class="loading-text">Loading Dashboard...</p>
+    </div>
+
+    <a href="index.html" class="back-to-home">
+        <i class="fas fa-arrow-left"></i> Back to Home
+    </a>
+
+    <div class="hospitaladmin-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="hospital-logo">
+                    <i class="fas fa-hospital"></i>
+                </div>
+                <h2 class="hospital-title">LAGOS GENERAL HOSPITAL</h2>
+                <p class="admin-role">Hospital Administrator</p>
+                <p class="admin-name">Dr. Ahmed Musa</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#dashboard" class="nav-item active" data-section="dashboard">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#staff" class="nav-item" data-section="staff">
+                    <i class="fas fa-users"></i>
+                    <span>Staff Management</span>
+                    <span class="badge">142</span>
+                </a>
+                <a href="#patients" class="nav-item" data-section="patients">
+                    <i class="fas fa-procedures"></i>
+                    <span>Patients</span>
+                    <span class="badge">284</span>
+                </a>
+                <a href="#appointments" class="nav-item" data-section="appointments">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Appointments</span>
+                    <span class="badge">56</span>
+                </a>
+                <a href="#wards" class="nav-item" data-section="wards">
+                    <i class="fas fa-bed"></i>
+                    <span>Wards & Beds</span>
+                    <span class="badge">85%</span>
+                </a>
+                <a href="#finance" class="nav-item" data-section="finance">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Financial Reports</span>
+                </a>
+                <a href="#inventory" class="nav-item" data-section="inventory">
+                    <i class="fas fa-pills"></i>
+                    <span>Inventory</span>
+                </a>
+                <a href="#nhis" class="nav-item" data-section="nhis">
+                    <i class="fas fa-file-invoice"></i>
+                    <span>NHIS Claims</span>
+                    <span class="badge warning">12</span>
+                </a>
+                <a href="#reports" class="nav-item" data-section="reports">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Reports</span>
+                </a>
+                <a href="#settings" class="nav-item" data-section="settings">
+                    <i class="fas fa-cog"></i>
+                    <span>Hospital Settings</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button class="emergency-btn">
+                    <i class="fas fa-exclamation-triangle"></i> Emergency Alert
+                </button>
+                <button class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="content-header">
+                <div class="header-left">
+                    <h1>Hospital Administration Dashboard</h1>
+                    <p class="welcome-text">Today: <span id="currentDate">Loading...</span></p>
+                </div>
+                <div class="header-right">
+                    <div class="hospital-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Lagos Island, Lagos State</span>
+                    </div>
+                    <div class="quick-stats">
+                        <div class="stat">
+                            <i class="fas fa-user-injured"></i>
+                            <span>24 Emergency Cases</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-clock"></i>
+                            <span>Avg. Wait: 45min</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="content-sections">
+                <!-- Dashboard Section -->
+                <section id="dashboard" class="content-section active">
+                    <div class="section-header">
+                        <h2>Hospital Overview</h2>
+                        <div class="time-range">
+                            <i class="fas fa-clock"></i>
+                            Real-time
+                        </div>
+                    </div>
+
+                    <!-- Hospital Stats -->
+                    <div class="hospital-stats">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-user-injured"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>Total Patients Today</h3>
+                                <div class="stat-value">284</div>
+                                <div class="stat-detail">
+                                    <span class="admitted">24 Admitted</span>
+                                    <span class="emergency">12 Emergency</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>Doctors On Duty</h3>
+                                <div class="stat-value">18/24</div>
+                                <div class="stat-detail">
+                                    <span class="available">18 Available</span>
+                                    <span class="off-duty">6 Off-duty</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-bed"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>Bed Occupancy</h3>
+                                <div class="stat-value">85%</div>
+                                <div class="stat-detail">
+                                    <span class="occupied">204 Occupied</span>
+                                    <span class="available">36 Available</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>Today's Revenue</h3>
+                                <div class="stat-value">₦2.4M</div>
+                                <div class="stat-detail">
+                                    <span class="cash">₦1.8M Cash</span>
+                                    <span class="insurance">₦0.6M Insurance</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ward Status -->
+                    <div class="ward-status">
+                        <h3>Ward Status Overview</h3>
+                        <div class="ward-grid">
+                            <div class="ward-card emergency">
+                                <h4>Emergency Ward</h4>
+                                <div class="ward-stats">
+                                    <span>24 Patients</span>
+                                    <span>85% Capacity</span>
+                                </div>
+                                <div class="ward-alert">
+                                    <i class="fas fa-exclamation-circle"></i>
+                                    High Priority: 8 Critical
+                                </div>
+                            </div>
+
+                            <div class="ward-card surgery">
+                                <h4>Surgery Ward</h4>
+                                <div class="ward-stats">
+                                    <span>18 Patients</span>
+                                    <span>72% Capacity</span>
+                                </div>
+                                <div class="ward-alert">
+                                    <i class="fas fa-clock"></i>
+                                    3 Surgeries Scheduled
+                                </div>
+                            </div>
+
+                            <div class="ward-card maternity">
+                                <h4>Maternity Ward</h4>
+                                <div class="ward-stats">
+                                    <span>32 Patients</span>
+                                    <span>90% Capacity</span>
+                                </div>
+                                <div class="ward-alert">
+                                    <i class="fas fa-baby"></i>
+                                    4 Deliveries Today
+                                </div>
+                            </div>
+
+                            <div class="ward-card pediatric">
+                                <h4>Pediatric Ward</h4>
+                                <div class="ward-stats">
+                                    <span>28 Patients</span>
+                                    <span>80% Capacity</span>
+                                </div>
+                                <div class="ward-alert">
+                                    <i class="fas fa-thermometer"></i>
+                                    12 Fever Cases
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recent Admissions -->
+                    <div class="recent-admissions">
+                        <div class="section-title">
+                            <h3>Recent Admissions (Last 24 Hours)</h3>
+                            <button class="btn-view-all">View All</button>
+                        </div>
+                        <table class="admissions-table">
+                            <thead>
+                                <tr>
+                                    <th>Patient ID</th>
+                                    <th>Name</th>
+                                    <th>Ward</th>
+                                    <th>Condition</th>
+                                    <th>Doctor</th>
+                                    <th>Time</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>PT-2024-00123</td>
+                                    <td>Chinedu Okoro</td>
+                                    <td>Emergency</td>
+                                    <td><span class="status critical">Critical</span></td>
+                                    <td>Dr. Adebayo</td>
+                                    <td>08:45 AM</td>
+                                </tr>
+                                <tr>
+                                    <td>PT-2024-00124</td>
+                                    <td>Fatima Bello</td>
+                                    <td>Maternity</td>
+                                    <td><span class="status stable">Stable</span></td>
+                                    <td>Dr. Chukwu</td>
+                                    <td>10:20 AM</td>
+                                </tr>
+                                <tr>
+                                    <td>PT-2024-00125</td>
+                                    <td>John Okafor</td>
+                                    <td>Surgery</td>
+                                    <td><span class="status serious">Serious</span></td>
+                                    <td>Dr. Ibrahim</td>
+                                    <td>11:15 AM</td>
+                                </tr>
+                                <tr>
+                                    <td>PT-2024-00126</td>
+                                    <td>Aisha Mohammed</td>
+                                    <td>Pediatric</td>
+                                    <td><span class="status stable">Stable</span></td>
+                                    <td>Dr. Ngozi</td>
+                                    <td>01:30 PM</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Other sections would go here -->
+                <section id="staff" class="content-section">
+                    <div class="section-header">
+                        <h2>Staff Management</h2>
+                        <button class="btn-primary">
+                            <i class="fas fa-user-plus"></i> Add Staff
+                        </button>
+                    </div>
+                    <div class="section-content">
+                        <p>Staff management content will appear here.</p>
+                    </div>
+                </section>
+
+                <!-- Add more sections as needed -->
+            </div>
+        </main>
+    </div>
+
+    <script src="hospitaladmin.js"></script>
+</body>
+</html>
